@@ -161,47 +161,48 @@ The following screenshots demonstrate the actual execution and functionality of 
 
 ### 9.1 Project Execution
 
-![Project Execution](Screenshots/01_Project_Execution.png)
+<img width="846" height="337" alt="image" src="https://github.com/user-attachments/assets/daed84b9-918d-42b6-8075-4b2cfc389904" />
 
 ### 9.2 Display Facility Configuration
 
-![Facility Configuration](Screenshots/02_Facility_Configuration.png)
+<img width="497" height="192" alt="image" src="https://github.com/user-attachments/assets/712251a1-6516-44c7-815e-f386e13dacc9" />
 
 ### 9.3 Change Maximum Visitor Capacity
 
-![Capacity Update](Screenshots/03_Capacity_Update.png)
+<img width="467" height="285" alt="image" src="https://github.com/user-attachments/assets/2184eea4-57c4-4a2c-a2e8-a6713a3c92d1" />
 
 ### 9.4 Invalid Capacity Validation
 
-![Invalid Capacity](Screenshots/04_Invalid_Capacity.png)
+<img width="566" height="287" alt="image" src="https://github.com/user-attachments/assets/2087a41e-f7f6-43bf-9ab3-c4dcde5f5bbd" />
+<img width="522" height="287" alt="image" src="https://github.com/user-attachments/assets/4ff501d4-8ffe-4b86-875e-f41de8e45476" />
 
 ### 9.5 Enable Maintenance Mode
 
-![Enable Maintenance](Screenshots/05_Enable_Maintenance.png)
+<img width="407" height="132" alt="image" src="https://github.com/user-attachments/assets/85563f22-e8fc-4706-9eff-49a2fa16605e" />
 
 ### 9.6 Visitor Management Status
 
-![Visitor Status](Screenshots/06_Visitor_Status.png)
+<img width="405" height="300" alt="image" src="https://github.com/user-attachments/assets/12fba456-ec1a-400d-bfcf-1ba34f179ded" />
 
 ### 9.7 Security Status
 
-![Security Status](Screenshots/07_Security_Status.png)
+<img width="401" height="298" alt="image" src="https://github.com/user-attachments/assets/44409b8b-f738-4252-b495-5b9280d87354" />
 
 ### 9.8 Disable Maintenance Mode
 
-![Disable Maintenance](Screenshots/08_Disable_Maintenance.png)
+<img width="446" height="731" alt="image" src="https://github.com/user-attachments/assets/1d945e7b-4bd9-4b49-bfc2-27185525fc78" />
 
 ### 9.9 Singleton Identity and Concurrent Access Verification
 
-![Singleton Verification](Screenshots/09_Singleton_Verification.png)
+<img width="527" height="838" alt="image" src="https://github.com/user-attachments/assets/c877351d-d6b5-406e-9e3b-968162d7a1f0" />
 
 ### 9.10 Invalid Menu Choice
 
-![Invalid Menu Choice](Screenshots/10_Invalid_Menu_Choice.png)
+<img width="571" height="216" alt="image" src="https://github.com/user-attachments/assets/cc0db04d-6f54-4efa-9146-9bc6962a280f" />
 
 ### 9.11 Application Exit
 
-![Application Exit](Screenshots/11_Application_Exit.png)
+<img width="432" height="230" alt="image" src="https://github.com/user-attachments/assets/1f0475de-578c-4464-aa6f-c9052d72cfe7" />
 
 ## 10. Acceptance Test Cases
 

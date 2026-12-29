@@ -53,8 +53,6 @@ EquipWatch
 ├── Services
 │   └── EquipmentMonitor.cs
 │
-├── Screenshots
-│
 ├── Program.cs
 ├── EquipWatch.csproj
 └── README.md
@@ -201,69 +199,47 @@ The following sections are reserved for actual application execution screenshots
 
 ### 9.1 Project Execution and Main Menu
 
-**Screenshot:** Initial application launch and menu display.
-
-![Project Execution](Screenshots/01_Project_Execution.png)
+<img width="683" height="418" alt="image" src="https://github.com/user-attachments/assets/50d547e8-3985-4400-9dae-002f63ba0355" />
 
 ### 9.2 Display Equipment Status
 
-**Screenshot:** Initial status of EQ101 and EQ102.
-
-![Equipment Status](Screenshots/02_Equipment_Status.png)
+<img width="532" height="308" alt="image" src="https://github.com/user-attachments/assets/98cce005-34fe-44fb-a335-befcbe9eaa4f" />
 
 ### 9.3 Subscribe Observer
 
-**Screenshot:** Successful observer subscription and duplicate subscription validation.
-
-![Observer Subscription](Screenshots/03_Observer_Subscription.png)
+<img width="516" height="382" alt="image" src="https://github.com/user-attachments/assets/db34f731-e42e-4715-add7-a992d2369325" />
 
 ### 9.4 Unsubscribe Observer
 
-**Screenshot:** Successful observer unsubscription.
-
-![Observer Unsubscription](Screenshots/04_Observer_Unsubscription.png)
+<img width="513" height="745" alt="image" src="https://github.com/user-attachments/assets/27380edb-d336-4350-a86f-e6318e6ac209" />
 
 ### 9.5 Change Equipment Status
 
-**Screenshot:** Equipment status change and automatic notifications received by subscribed observers.
-
-![Status Change](Screenshots/05_Status_Change.png)
+<img width="686" height="467" alt="image" src="https://github.com/user-attachments/assets/be9b22cd-ad0c-412e-9ece-427795cbb724" />
 
 ### 9.6 Display Observer Subscriptions
 
-**Screenshot:** Current observer subscriptions for each equipment unit.
-
-![Observer List](Screenshots/06_Observer_Subscriptions.png)
+<img width="450" height="443" alt="image" src="https://github.com/user-attachments/assets/21f54263-3d7a-49ec-baa1-d034054a55b8" />
 
 ### 9.7 Display Audit History
 
-**Screenshot:** Audit Department records containing equipment status changes and timestamps.
-
-![Audit History](Screenshots/07_Audit_History.png)
+<img width="562" height="286" alt="image" src="https://github.com/user-attachments/assets/51279566-6440-4eef-81ed-650879a6543c" />
 
 ### 9.8 Demonstrate Observer Failure
 
-**Screenshot:** Failing observer exception and successful notification of the remaining observers.
-
-![Observer Failure](Screenshots/08_Observer_Failure.png)
+<img width="717" height="417" alt="image" src="https://github.com/user-attachments/assets/c3c50c36-c7c7-443f-8de6-9978f1e97c4b" />
 
 ### 9.9 Final Equipment Status
 
-**Screenshot:** Equipment status after the notification demonstrations.
-
-![Final Equipment Status](Screenshots/09_Final_Equipment_Status.png)
+<img width="493" height="301" alt="image" src="https://github.com/user-attachments/assets/7e67d5a9-6def-4999-b8e8-2ef38112ac4f" />
 
 ### 9.10 Invalid Menu Choice
 
-**Screenshot:** Validation of an invalid menu selection.
-
-![Invalid Menu Choice](Screenshots/10_Invalid_Menu_Choice.png)
+<img width="495" height="227" alt="image" src="https://github.com/user-attachments/assets/59ae8d16-4ae6-450a-9e19-4d63ee912009" />
 
 ### 9.11 Application Exit
 
-**Screenshot:** Application exit confirmation.
-
-![Application Exit](Screenshots/11_Application_Exit.png)
+<img width="503" height="242" alt="image" src="https://github.com/user-attachments/assets/6478edca-2a9d-4494-aa3b-59f4d5f04aeb" />
 
 ## 10. Acceptance Test Cases
 
@@ -325,5 +301,7 @@ dotnet restore
 dotnet build
 dotnet run
 ```
+
+<img width="731" height="560" alt="image" src="https://github.com/user-attachments/assets/de20a01e-3975-41c5-af06-42276d1f3c52" />
 
 The EquipWatch console application will start and display its interactive menu.

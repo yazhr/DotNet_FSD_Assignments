@@ -256,6 +256,8 @@ dotnet build
 dotnet run
 ```
 
+<img width="757" height="440" alt="image" src="https://github.com/user-attachments/assets/4e1d6ffb-3bc8-47d2-8556-baadae6db3b8" />
+
 The FacilityCare console application will start and display its interactive interface.
 
 ## 15. Conclusion

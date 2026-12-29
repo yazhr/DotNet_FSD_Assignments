@@ -44,8 +44,6 @@ FacilityCare
 ├── Services
 │   └── ConfigurationService.cs
 │
-├── Screenshots
-│
 ├── Program.cs
 ├── FacilityCare.csproj
 └── README.md

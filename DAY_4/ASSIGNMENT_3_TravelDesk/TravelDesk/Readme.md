@@ -43,8 +43,6 @@ TravelDesk
 ├── Services
 │   └── BookingService.cs
 │
-├── Screenshots
-│
 ├── Program.cs
 ├── TravelDesk.csproj
 └── README.md
@@ -152,59 +150,38 @@ dotnet run
 
 ## 11. Application Screenshots
 
-### Screenshot 01 – Project Structure
+### Application Execution
 
-Paste the screenshot showing the complete TravelDesk folder structure here.
+<img width="682" height="181" alt="image" src="https://github.com/user-attachments/assets/7c58a6c0-e8c9-413c-8bb3-9675bea57c7b" />
 
-![Project Structure](Screenshots/01_Project_Structure.png)
+### Internal Hotel Booking
 
-### Screenshot 02 – Application Execution
+<img width="435" height="408" alt="image" src="https://github.com/user-attachments/assets/8cd41466-79bb-48a8-98d5-f2ad78d77c72" />
 
-Paste the screenshot showing the application menu after running the project.
+### Legacy Hotel Booking
 
-![Application Execution](Screenshots/02_Application_Execution.png)
+<img width="516" height="555" alt="image" src="https://github.com/user-attachments/assets/0b2755b1-885c-4ded-8b7e-50491bb64c76" />
+<img width="407" height="102" alt="image" src="https://github.com/user-attachments/assets/d9533908-8708-489e-9b7b-74718f1fcec1" />
 
-### Screenshot 03 – Internal Hotel Booking
+### Legacy Request Diagnostics
 
-Paste the screenshot showing a successful internal hotel booking.
+<img width="407" height="127" alt="image" src="https://github.com/user-attachments/assets/740fba1b-d1f5-4a84-855e-255f93441041" />
 
-![Internal Hotel Booking](Screenshots/03_Internal_Hotel_Booking.png)
+### Hotel Unavailable
 
-### Screenshot 04 – Legacy Hotel Booking
+<img width="472" height="518" alt="image" src="https://github.com/user-attachments/assets/1b52f1ea-a3f9-4dec-8ffd-0a18f6259f5a" />
 
-Paste the screenshot showing a successful legacy hotel booking.
+### Invalid Booking Details
 
-![Legacy Hotel Booking](Screenshots/04_Legacy_Hotel_Booking.png)
+<img width="465" height="371" alt="image" src="https://github.com/user-attachments/assets/9b74cc80-4336-485c-83f8-2f6ddc23f36e" />
 
-### Screenshot 05 – Legacy Request Diagnostics
+### Booking History
 
-Paste the screenshot showing the converted legacy request values, including dates, room class, and paise.
+<img width="455" height="527" alt="image" src="https://github.com/user-attachments/assets/b29b9d1e-bdc1-4f90-832f-bda06efbfb8e" />
 
-![Legacy Request Diagnostics](Screenshots/05_Legacy_Request_Diagnostics.png)
+### Application Exit
 
-### Screenshot 06 – Hotel Unavailable
-
-Paste the screenshot showing the unavailable response for hotel H102.
-
-![Hotel Unavailable](Screenshots/06_Hotel_Unavailable.png)
-
-### Screenshot 07 – Invalid Booking Details
-
-Paste the screenshot showing validation or invalid hotel details.
-
-![Invalid Booking Details](Screenshots/07_Invalid_Booking_Details.png)
-
-### Screenshot 08 – Booking History
-
-Paste the screenshot showing successful bookings in the booking history.
-
-![Booking History](Screenshots/08_Booking_History.png)
-
-### Screenshot 09 – Application Exit
-
-Paste the screenshot showing the application exit message.
-
-![Application Exit](Screenshots/09_Application_Exit.png)
+<img width="377" height="161" alt="image" src="https://github.com/user-attachments/assets/ca987db9-260e-41ec-8468-4a5d7af9e249" />
 
 ## 12. Test Cases
 

@@ -170,7 +170,7 @@ Database: moviemax_db
 Collection: showtimes
 ```
 
-<img width="1017" height="446" alt="image" src="https://github.com/user-attachments/assets/ca58d7b1-9019-4bed-bedc-98065469eb6e" />
+<img width="1017" height="446" alt="Screenshot 2026-12-28 173021" src="https://github.com/user-attachments/assets/ed7e3f2e-d325-4f76-b9da-3d1e1495da58" />
 
 ## Application Menu
 
@@ -191,7 +191,7 @@ Collection: showtimes
  0. Exit
 ```
 
-<img width="1032" height="700" alt="image" src="https://github.com/user-attachments/assets/7c816701-f53c-4b78-b23e-972b45ddf904" />
+<img width="1032" height="700" alt="Screenshot 2026-12-28 173115" src="https://github.com/user-attachments/assets/59a26cc4-d359-4435-bd1c-87d3bc93fdab" />
 
 ## Implemented Features
 
@@ -228,79 +228,83 @@ Collection: showtimes
 
 #### Database and collection
 
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/ffb4e268-d122-4456-a173-cb49839e57dd" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-28 173219" src="https://github.com/user-attachments/assets/f5a561bb-cd1e-47e5-b2a9-77597a0c57d6" />
 
 #### Initial six documents
 
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/75e99623-22d6-4864-96ff-67cf04532e8c" />
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/2b34e7cb-7c85-4d84-a42b-1c80e6f54359" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-28 173339" src="https://github.com/user-attachments/assets/6f2b4ebd-ec39-42c0-8030-843620277a59" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-28 173330" src="https://github.com/user-attachments/assets/34932eff-f2ce-49f7-8285-8fbd0badc236" />
 
 ### Application Screenshots
 
 #### Application start and menu
 
-<img width="930" height="733" alt="image" src="https://github.com/user-attachments/assets/9efd3ba1-c2ba-4083-b90c-d9fd618f9c27" />
+<img width="930" height="733" alt="Screenshot 2026-12-28 173406" src="https://github.com/user-attachments/assets/7f1d97e5-2515-4640-a381-12bf43869252" />
 
 #### Add movie show
 
-<img width="680" height="515" alt="image" src="https://github.com/user-attachments/assets/4a3e7b78-5a50-4b5e-9586-8c88b3a3f295" />
+<img width="680" height="515" alt="Screenshot 2026-12-28 173643" src="https://github.com/user-attachments/assets/0913ce75-90d9-4581-803d-38a1eb03bae4" />
 
 #### Display all movie shows
 
-<img width="612" height="767" alt="image" src="https://github.com/user-attachments/assets/0a428f22-3b4d-46cc-b03d-b6f436e0aa38" />
-<img width="531" height="870" alt="image" src="https://github.com/user-attachments/assets/62418c27-6345-4d15-a8d7-4c70167d5d8e" />
+<img width="612" height="767" alt="Screenshot 2026-12-28 173739" src="https://github.com/user-attachments/assets/ebe2cba7-1c4d-48cc-bb3e-6d4922c19e56" />
+<img width="531" height="870" alt="Screenshot 2026-12-28 173759" src="https://github.com/user-attachments/assets/278c824a-e29a-4d6b-b399-d8e188312421" />
 
 #### Search and filtering
 ### Search show by Show ID
-<img width="412" height="342" alt="image" src="https://github.com/user-attachments/assets/c46ce7fc-7356-4312-8972-d78a9150242c" />
+
+<img width="412" height="342" alt="Screenshot 2026-12-28 173904" src="https://github.com/user-attachments/assets/568c9d90-d8e5-4eb4-bfe3-fae4e1442c4d" />
 
 ### Search movies by genre
 
-<img width="457" height="592" alt="image" src="https://github.com/user-attachments/assets/a9fcd5ca-3aed-4b46-804e-9c8c5a0ea82c" />
+<img width="457" height="592" alt="Screenshot 2026-12-28 173946" src="https://github.com/user-attachments/assets/532dc7d6-5c38-48ea-8a49-d5da77b9c230" />
 
 ## Search movies by language
 
-<img width="610" height="825" alt="image" src="https://github.com/user-attachments/assets/20c4d84f-4cc8-4ffe-8342-4e2201a040bd" />
+<img width="610" height="825" alt="Screenshot 2026-12-28 174029" src="https://github.com/user-attachments/assets/2f4f7918-56da-462c-8495-800afc69265b" />
 
 ## Search movies by ticket price range
 
-<img width="528" height="797" alt="image" src="https://github.com/user-attachments/assets/4a9d0bc1-6a43-4da9-8c9c-c5abd1a804dd" />
-<img width="407" height="486" alt="image" src="https://github.com/user-attachments/assets/2f0fd263-d5ba-40e9-b840-38c959f117a0" />
+<img width="528" height="797" alt="Screenshot 2026-12-28 174119" src="https://github.com/user-attachments/assets/66bd5be0-2531-4bbd-a198-b90e7b9a9686" />
+<img width="407" height="486" alt="Screenshot 2026-12-28 174134" src="https://github.com/user-attachments/assets/30a07a4a-7313-494a-b912-af6961bcc6db" />
 
 ### Display available movie shows
 
-<img width="516" height="762" alt="image" src="https://github.com/user-attachments/assets/9edd1bb7-b5a8-4ecb-b092-5cfe058386e8" />
-<img width="370" height="482" alt="image" src="https://github.com/user-attachments/assets/1e0ea4e8-6b6c-4b79-96d2-7c968230d03f" />
+<img width="516" height="762" alt="Screenshot 2026-12-28 174229" src="https://github.com/user-attachments/assets/4b98a6fd-35b2-49a2-82bf-e3dc33ff6947" />
+<img width="370" height="482" alt="Screenshot 2026-12-28 174239" src="https://github.com/user-attachments/assets/8148170e-e98b-4f45-a622-2e1f2a806b3a" />
 
 #### Price update
 
-<img width="328" height="192" alt="image" src="https://github.com/user-attachments/assets/513e07fc-e009-4d45-8aad-ba1e4d95c391" />
+<img width="328" height="192" alt="Screenshot 2026-12-28 174330" src="https://github.com/user-attachments/assets/4a2a51e8-8cc8-41d2-ab4f-339e581c6eba" />
 
 #### Ticket booking
 
-<img width="317" height="282" alt="image" src="https://github.com/user-attachments/assets/028820e2-7610-45dc-9575-85c869d744b2" />
+<img width="317" height="282" alt="Screenshot 2026-12-28 174407" src="https://github.com/user-attachments/assets/9ba8ecbb-8a45-4fb6-afad-1965d313a563" />
 
 #### Ticket cancellation
 
-<img width="372" height="206" alt="image" src="https://github.com/user-attachments/assets/e54c1a54-c8d3-4f2e-86a7-e0ec38ec4c49" />
+<img width="372" height="206" alt="Screenshot 2026-12-28 174446" src="https://github.com/user-attachments/assets/25c08aa2-f00f-44c5-94cd-61a14ad2b637" />
 
 #### Delete operation
 
-<img width="300" height="188" alt="image" src="https://github.com/user-attachments/assets/81fc4258-d550-462b-b67e-152678849bae" />
+<img width="300" height="188" alt="Screenshot 2026-12-28 174537" src="https://github.com/user-attachments/assets/89c6466b-cda5-453b-8429-46d370ea499c" />
 
 ### Sort movies by ticket price
 
-<img width="470" height="722" alt="image" src="https://github.com/user-attachments/assets/5d03c94e-6d8b-4157-8b83-6223a52c345d" />
-<img width="368" height="612" alt="image" src="https://github.com/user-attachments/assets/8f1bd380-0cfb-454f-adf3-fb187092155a" />
-<img width="513" height="732" alt="image" src="https://github.com/user-attachments/assets/eaeb28a2-e21d-415e-af98-13f57471acdf" />
-<img width="290" height="630" alt="image" src="https://github.com/user-attachments/assets/7cc4a2ae-bda5-4909-af8e-e71d675cc0ab" />
+<img width="470" height="722" alt="Screenshot 2026-12-28 174654" src="https://github.com/user-attachments/assets/fb094daa-0ca0-4a05-9d3f-acb6a682a520" />
+<img width="368" height="612" alt="Screenshot 2026-12-28 174734" src="https://github.com/user-attachments/assets/949179a1-003a-42e9-bf83-80763c6ec27e" />
+<img width="513" height="732" alt="Screenshot 2026-12-28 174748" src="https://github.com/user-attachments/assets/9ae032a3-ef44-4ca7-87d6-8651756e5d82" />
+<img width="290" height="630" alt="Screenshot 2026-12-28 174804" src="https://github.com/user-attachments/assets/cfc89236-f898-4ab5-937c-e29ad6a3f433" />
+
 
 ### Display unique movie genres
 
-<img width="263" height="211" alt="image" src="https://github.com/user-attachments/assets/21270332-d445-46fc-b83c-93e27132be0c" />
+<img width="263" height="211" alt="Screenshot 2026-12-28 174831" src="https://github.com/user-attachments/assets/f5dfade2-ae19-486b-97d1-a54fe5f06452" />
 
 ### Exit
-<img width="311" height="67" alt="image" src="https://github.com/user-attachments/assets/78a23da7-ae74-464d-b044-caf412ab759a" />
+
+<img width="311" height="67" alt="Screenshot 2026-12-28 175013" src="https://github.com/user-attachments/assets/6c347b57-063b-4f90-8729-69729cdced05" />
 
 ## Submission Checklist
 

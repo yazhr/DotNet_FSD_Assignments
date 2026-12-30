@@ -113,35 +113,36 @@ After a successful rental request, the application displays:
 
 ### 6.1 Equipment Listing
 
-
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/eb96a2ef-1f64-4df1-8b77-68a3cee52f65" />
 
 ### 6.2 Search Equipment
 
-
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/fcca25cb-6d84-45d2-9bae-e14095b60422" />
 
 ### 6.3 Equipment Details
 
-
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/82da9b96-c0a0-4883-bf23-6d8e7475cca5" />
 
 ### 6.4 Rental Form
 
-
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/84e1cd6d-347c-44e9-910a-a360bbf6de2e" />
 
 ### 6.5 Invalid Employee Name
 
-
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/0ece9ae4-45a8-41ec-8d26-e2a03e5e4509" />
 
 ### 6.6 Invalid Email
 
-
+<img width="1918" height="1072" alt="image" src="https://github.com/user-attachments/assets/e16d0bd5-c145-4944-bebd-c6e7a1c4c9f9" />
 
 ### 6.7 Invalid Rental Days
 
-
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/dc277b10-34be-47cc-9010-2eb7443d76eb" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/ae367f3f-f30c-46f0-a6a7-7adc7311e6e1" />
 
 ### 6.8 Rental Confirmation
 
-
+<img width="1915" height="1077" alt="image" src="https://github.com/user-attachments/assets/019f03c6-c8f6-48f3-b51a-3634e3acc2c9" />
 
 ## 7. How to Run the Application
 

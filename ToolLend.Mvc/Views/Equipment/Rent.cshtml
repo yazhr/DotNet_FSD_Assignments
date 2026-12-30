@@ -1,0 +1,136 @@
+﻿@model ToolLend.Mvc.Models.RentalRequest
+
+@{
+    ViewData["Title"] = "Rent Equipment";
+}
+
+<div class="container mt-4">
+
+    <h2 class="text-primary">Rent Equipment</h2>
+
+    <p class="text-muted">
+        Fill in the details below to submit your rental request.
+    </p>
+
+    <hr />
+
+    <div class="card shadow" style="max-width: 750px;">
+
+        <div class="card-body">
+
+            <form asp-controller="Equipment"
+                  asp-action="Rent"
+                  method="post">
+
+                @Html.AntiForgeryToken()
+
+                <div asp-validation-summary="ModelOnly"
+                     class="text-danger mb-3">
+                </div>
+
+                <!-- Equipment Selection -->
+                <div class="mb-3">
+
+                    <label asp-for="EquipmentId"
+                           class="form-label">
+                        Select Equipment
+                    </label>
+
+                    <select asp-for="EquipmentId"
+                            asp-items="ViewBag.EquipmentList"
+                            class="form-select">
+
+                        <option value="">-- Select Equipment --</option>
+
+                    </select>
+
+                    <span asp-validation-for="EquipmentId"
+                          class="text-danger">
+                    </span>
+
+                </div>
+
+                <!-- Employee Name -->
+                <div class="mb-3">
+
+                    <label asp-for="EmployeeName"
+                           class="form-label">
+                        Employee Name
+                    </label>
+
+                    <input asp-for="EmployeeName"
+                           class="form-control"
+                           placeholder="Enter employee name"
+                           autocomplete="name" />
+
+                    <span asp-validation-for="EmployeeName"
+                          class="text-danger">
+                    </span>
+
+                </div>
+
+                <!-- Email -->
+                <div class="mb-3">
+
+                    <label asp-for="Email"
+                           class="form-label">
+                        Email Address
+                    </label>
+
+                    <input asp-for="Email"
+                           type="email"
+                           class="form-control"
+                           placeholder="Enter email address" />
+
+                    <span asp-validation-for="Email"
+                          class="text-danger">
+                    </span>
+
+                </div>
+
+                <!-- Rental Days -->
+                <div class="mb-3">
+
+                    <label asp-for="RentalDays"
+                           class="form-label">
+                        Rental Days (1–7)
+                    </label>
+
+                    <input asp-for="RentalDays"
+                           type="number"
+                           min="1"
+                           max="7"
+                           class="form-control"
+                           placeholder="Enter rental days" />
+
+                    <span asp-validation-for="RentalDays"
+                          class="text-danger">
+                    </span>
+
+                </div>
+
+                <!-- Buttons -->
+                <button type="submit"
+                        class="btn btn-success">
+                    Submit Rental Request
+                </button>
+
+                <a asp-controller="Equipment"
+                   asp-action="Index"
+                   class="btn btn-secondary">
+                    Cancel
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+
+    <partial name="_ValidationScriptsPartial" />
+
+}

@@ -1,0 +1,67 @@
+﻿@model ToolLend.Mvc.Models.Equipment
+
+@{
+    ViewData["Title"] = "Equipment Details";
+}
+
+<div class="container mt-4">
+
+    <h2 class="text-primary">Equipment Details</h2>
+
+    <hr />
+
+    <div class="card shadow" style="max-width: 550px;">
+
+        <div class="card-header bg-primary text-white">
+
+            <h4>@Model.EquipmentName</h4>
+
+        </div>
+
+        <div class="card-body">
+
+            <p>
+                <strong>Equipment ID:</strong>
+                @Model.EquipmentId
+            </p>
+
+            <p>
+                <strong>Equipment Name:</strong>
+                @Model.EquipmentName
+            </p>
+
+            <p>
+                <strong>Category:</strong>
+                @Model.Category
+            </p>
+
+            <p>
+                <strong>Brand:</strong>
+                @Model.Brand
+            </p>
+
+            <p>
+                <strong>Daily Rental Cost:</strong>
+                ₹@Model.DailyRentalCost
+            </p>
+
+            <hr />
+
+            <a asp-controller="Equipment"
+               asp-action="Rent"
+               asp-route-id="@Model.EquipmentId"
+               class="btn btn-success">
+                Rent Equipment
+            </a>
+
+            <a asp-controller="Equipment"
+               asp-action="Index"
+               class="btn btn-secondary">
+                Back to Equipment
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

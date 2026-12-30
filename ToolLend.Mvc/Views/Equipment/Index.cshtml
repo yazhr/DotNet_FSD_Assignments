@@ -1,0 +1,107 @@
+﻿@model IEnumerable<ToolLend.Mvc.Models.Equipment>
+
+@{
+    ViewData["Title"] = "Equipment List";
+}
+
+<div class="container mt-4">
+
+    <h2 class="text-primary">@ViewBag.ApplicationName</h2>
+
+    <p class="text-muted">
+        Department: @ViewData["Department"]
+    </p>
+
+    <hr />
+
+    <h3>Available Equipment</h3>
+
+    <!-- Search Equipment -->
+    <form asp-controller="Equipment"
+          asp-action="Index"
+          method="get"
+          class="mb-3">
+
+        <div class="input-group">
+
+            <input type="text"
+                   name="searchString"
+                   value="@ViewBag.SearchString"
+                   class="form-control"
+                   placeholder="Search equipment by name" />
+
+            <button type="submit" class="btn btn-primary">
+                Search
+            </button>
+
+            <a asp-action="Index" class="btn btn-secondary">
+                Clear
+            </a>
+
+        </div>
+
+    </form>
+
+    <!-- Equipment Table -->
+    <table class="table table-bordered table-striped">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Equipment ID</th>
+                <th>Equipment Name</th>
+                <th>Category</th>
+                <th>Brand</th>
+                <th>Daily Rental Cost</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>@item.EquipmentId</td>
+
+                    <td>@item.EquipmentName</td>
+
+                    <td>@item.Category</td>
+
+                    <td>@item.Brand</td>
+
+                    <td>₹@item.DailyRentalCost</td>
+
+                    <td>
+
+                        <a asp-controller="Equipment"
+                           asp-action="Details"
+                           asp-route-id="@item.EquipmentId"
+                           class="btn btn-info btn-sm">
+                            View Details
+                        </a>
+
+                        <a asp-controller="Equipment"
+                           asp-action="Rent"
+                           asp-route-id="@item.EquipmentId"
+                           class="btn btn-success btn-sm">
+                            Rent Equipment
+                        </a>
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-warning">
+            No equipment found.
+        </div>
+    }
+
+</div>

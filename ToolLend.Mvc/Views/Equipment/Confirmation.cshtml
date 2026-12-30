@@ -1,0 +1,61 @@
+﻿@{
+    ViewData["Title"] = "Rental Confirmation";
+}
+
+<div class="container mt-5">
+
+    <div class="card shadow mx-auto" style="max-width: 600px;">
+
+        <div class="card-header bg-success text-white text-center">
+            <h3>Rental Request Successful!</h3>
+        </div>
+
+        <div class="card-body">
+
+            <div class="alert alert-success text-center">
+                Your equipment rental request has been submitted successfully.
+            </div>
+
+            <h4 class="mb-3">Rental Details</h4>
+
+            <table class="table table-bordered">
+
+                <tr>
+                    <th>Equipment Name</th>
+                    <td>@TempData["EquipmentName"]</td>
+                </tr>
+
+                <tr>
+                    <th>Employee Name</th>
+                    <td>@TempData["EmployeeName"]</td>
+                </tr>
+
+                <tr>
+                    <th>Rental Days</th>
+                    <td>@TempData["RentalDays"]</td>
+                </tr>
+
+                <tr class="table-success">
+                    <th>Total Rental Cost</th>
+                    <td>
+                        <strong>₹@TempData["TotalCost"]</strong>
+                    </td>
+                </tr>
+
+            </table>
+
+            <div class="text-center">
+
+                <a asp-controller="Equipment"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    Back to Equipment List
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

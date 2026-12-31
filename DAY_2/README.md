@@ -29,7 +29,7 @@ use fleetgo_rental
 db.createCollection("vehicles")
 show collections
 ```
-<img width="1917" height="947" alt="Screenshot 2026-12-24 170428" src="https://github.com/user-attachments/assets/45990e02-41ac-417a-8c32-7d51c0562b12" />
+<img width="940" height="464" alt="image" src="https://github.com/user-attachments/assets/713e55fd-bd6c-42bd-95fa-b20f03ba6fb1" />
 
 **Expected:** Database `fleetgo_rental` and collection `vehicles` are created.
 

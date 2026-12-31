@@ -63,8 +63,8 @@ db.vehicles.insertOne({
 
 db.vehicles.findOne({ vehicleId: "V101" })
 ```
-<img width="1916" height="1077" alt="Screenshot 2026-12-24 170528" src="https://github.com/user-attachments/assets/11eb40e7-2655-4d3f-b22c-c33c9f7b3c3a" />
-<img width="1918" height="856" alt="Screenshot 2026-12-24 170554" src="https://github.com/user-attachments/assets/aa8444dd-3709-4ceb-a356-c87a278a75a0" />
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/865458ad-f26c-44f8-a329-57716e9b0883" />
+<img width="940" height="420" alt="image" src="https://github.com/user-attachments/assets/cd874ffc-1529-4829-99ae-7658307e5709" />
 
 **Expected:** One document inserted successfully.
 
@@ -227,21 +227,22 @@ db.vehicles.insertMany([
 db.vehicles.countDocuments()
 db.vehicles.find().pretty()
 ```
-<img width="1913" height="1077" alt="Screenshot 2026-12-24 170800" src="https://github.com/user-attachments/assets/9eb648d8-3f2c-4ba9-97db-598f7f271f2b" />
-<img width="1918" height="1077" alt="Screenshot 2026-12-24 170819" src="https://github.com/user-attachments/assets/93f6e165-a5f8-4887-bae6-1a85cc0b498f" />
-<img width="1918" height="1078" alt="Screenshot 2026-12-24 170829" src="https://github.com/user-attachments/assets/1bec3b73-e40e-4f50-bec6-f7716cef2ac6" />
-<img width="1918" height="1077" alt="Screenshot 2026-12-24 170837" src="https://github.com/user-attachments/assets/3c5d0502-90e0-4495-963d-9b422e0a6455" />
-<img width="1918" height="1078" alt="Screenshot 2026-12-24 170854" src="https://github.com/user-attachments/assets/9dce9c79-b5a6-4929-a8a5-a6cb5d0420aa" />
-<img width="1907" height="1076" alt="Screenshot 2026-12-24 170903" src="https://github.com/user-attachments/assets/bac2bc85-28ba-4019-bc98-476c859d184b" />
-<img width="1830" height="1078" alt="Screenshot 2026-12-24 170911" src="https://github.com/user-attachments/assets/91b6ab8a-2ad6-45a3-bd98-1686aceaac21" />
-<img width="1918" height="1077" alt="Screenshot 2026-12-24 170918" src="https://github.com/user-attachments/assets/a216352a-856d-4751-90e6-d766ecaee2e1" />
-<img width="1912" height="1022" alt="Screenshot 2026-12-24 170932" src="https://github.com/user-attachments/assets/7a4c0278-372e-4836-afa7-1adad29865ec" />
-<img width="1918" height="1078" alt="Screenshot 2026-12-24 170941" src="https://github.com/user-attachments/assets/6bc9fa01-b990-43e2-b928-0980e59b11b3" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-24 170949" src="https://github.com/user-attachments/assets/6c681f85-c738-4569-b764-38066942cf38" />
-<img width="1918" height="1078" alt="Screenshot 2026-12-24 171014" src="https://github.com/user-attachments/assets/9383a453-b4a6-4a2b-8516-1123b1abda91" />
-<img width="1918" height="1078" alt="Screenshot 2026-12-24 171024" src="https://github.com/user-attachments/assets/09318989-65b5-42bc-861d-ce6404539394" />
-<img width="1918" height="1078" alt="Screenshot 2026-12-24 171030" src="https://github.com/user-attachments/assets/7a68116f-e77c-47a9-b5bc-edbb3b1bb95c" />
-<img width="1918" height="540" alt="Screenshot 2026-12-24 171044" src="https://github.com/user-attachments/assets/f01b49a1-3597-4bfb-af60-c7627d6dc39e" />
+<img width="944" height="443" alt="image" src="https://github.com/user-attachments/assets/4b8cb36c-9e99-4eac-b5e7-33e726959af0" />
+<img width="954" height="444" alt="image" src="https://github.com/user-attachments/assets/e828f445-a110-4eef-9e24-dc6d6f842363" />
+<img width="951" height="446" alt="image" src="https://github.com/user-attachments/assets/3e642c38-95ba-49b9-979c-ad176dda2fb9" />
+<img width="965" height="445" alt="image" src="https://github.com/user-attachments/assets/601c261b-daa9-4b93-81a8-a49c61b8dc32" />
+<img width="965" height="450" alt="image" src="https://github.com/user-attachments/assets/dcab0f82-80f0-4d5a-8cdf-1d896b745e8c" />
+<img width="961" height="453" alt="image" src="https://github.com/user-attachments/assets/433f7e23-c0eb-4449-9313-0256e64f8aa5" />
+<img width="956" height="457" alt="image" src="https://github.com/user-attachments/assets/5fdc243c-08f9-4725-83ec-748f70d75813" />
+<img width="961" height="454" alt="image" src="https://github.com/user-attachments/assets/c0ce3a43-ed96-4242-9a57-ec4e09f4b412" />
+<img width="965" height="449" alt="image" src="https://github.com/user-attachments/assets/f116ffb6-a679-40f5-8c2f-ec05716c1541" />
+<img width="863" height="334" alt="image" src="https://github.com/user-attachments/assets/825c3d35-8e5b-4c5c-9ae7-040d0a4b5427" />
+<img width="981" height="401" alt="image" src="https://github.com/user-attachments/assets/ef8dcaf3-a572-49e4-a1d6-c8bf23827aad" />
+<img width="988" height="472" alt="image" src="https://github.com/user-attachments/assets/326bae11-359e-4511-80ca-8081ac4c0b22" />
+<img width="988" height="494" alt="image" src="https://github.com/user-attachments/assets/4f5b1ad6-f09d-4de9-ab32-b5dfe9ca8146" />
+<img width="986" height="439" alt="image" src="https://github.com/user-attachments/assets/18d530fb-f38d-4659-b606-7af9af121ffd" />
+<img width="986" height="265" alt="image" src="https://github.com/user-attachments/assets/3b0bab5a-9471-455c-8dc3-95f7025f5873" />
+
 
 **Expected:** Nine documents inserted. Total documents: 10.
 
@@ -257,9 +258,9 @@ In MongoDB Compass, use this filter:
 { vehicleId: "V105" }
 ```
 
-<img width="1833" height="560" alt="Screenshot 2026-12-24 171141" src="https://github.com/user-attachments/assets/c38978ab-a7b0-4ed7-9526-f731c143bfb5" />
-<img width="1892" height="1050" alt="Screenshot 2026-12-24 171211" src="https://github.com/user-attachments/assets/c11b50aa-f981-4d9f-ba3c-94cf83dfe011" />
-
+<img width="940" height="287" alt="image" src="https://github.com/user-attachments/assets/da913c2f-2a2a-4c36-a3ca-3b866c462445" />
+<img width="940" height="522" alt="image" src="https://github.com/user-attachments/assets/48f2febc-3f78-40fb-988d-bcd1a4e55a23" />
+<img width="940" height="265" alt="image" src="https://github.com/user-attachments/assets/ad6cfb56-6de9-4134-ba71-ccfb6bc8796d" />
 
 **Expected:** V105 – Creta document is displayed.
 
@@ -275,9 +276,10 @@ db.vehicles.find({ category: { $eq: "SUV" } })
 
 db.vehicles.find({ category: { $ne: "SUV" } })
 ```
-<img width="1902" height="972" alt="Screenshot 2026-12-24 172913" src="https://github.com/user-attachments/assets/be3cb0da-b239-4010-8a27-57922bc8dfaf" />
-<img width="1902" height="1078" alt="Screenshot 2026-12-24 172928" src="https://github.com/user-attachments/assets/319b4e69-028d-4bb0-afbd-b2cfd3807db6" />
-<img width="1918" height="1078" alt="Screenshot 2026-12-24 172951" src="https://github.com/user-attachments/assets/56b62760-1387-4400-a411-5c43438ffb3a" />
+
+<img width="940" height="481" alt="image" src="https://github.com/user-attachments/assets/304b4b65-c2be-484a-93f9-e7014dcd0fad" />
+<img width="972" height="401" alt="image" src="https://github.com/user-attachments/assets/9773d6a0-02a1-43c6-b1ed-defc34a72a49" />
+<img width="972" height="426" alt="image" src="https://github.com/user-attachments/assets/dce762a5-623c-4baf-b193-68aa8fc23db2" />
 
 **Expected counts:** 3 and 7.
 
@@ -288,9 +290,9 @@ db.vehicles.find({ dailyRate: { $gt: 2400 } })
 
 db.vehicles.find({ dailyRate: { $gte: 2800 } })
 ```
-<img width="1917" height="1077" alt="Screenshot 2026-12-24 173222" src="https://github.com/user-attachments/assets/07adc214-af8b-4abe-b351-24c6c4dc3a72" />
-<img width="1918" height="575" alt="Screenshot 2026-12-24 173343" src="https://github.com/user-attachments/assets/a8114b0a-02ed-4b74-b1bf-40e92b5ff70e" />
-<img width="1918" height="1078" alt="Screenshot 2026-12-24 173358" src="https://github.com/user-attachments/assets/4c81a3e4-7759-4931-ba0e-57b6b8481978" />
+<img width="940" height="528" alt="image" src="https://github.com/user-attachments/assets/ab629886-6c2a-4ccf-a4d8-6ec6bb52bb8e" />
+<img width="940" height="282" alt="image" src="https://github.com/user-attachments/assets/d2bbc313-39fb-4cf3-99f1-3d7ab0fcacad" />
+<img width="940" height="528" alt="image" src="https://github.com/user-attachments/assets/bd075d21-f4ef-4c6b-b371-946ef758a484" />
 
 **Expected counts:** 5 and 4.
 
@@ -302,8 +304,8 @@ db.vehicles.find({ availableUnits: { $lt: 3 } })
 db.vehicles.find({ availableUnits: { $lte: 1 } })
 ```
 
-<img width="1912" height="1043" alt="Screenshot 2026-12-24 173659" src="https://github.com/user-attachments/assets/616ba50b-97e3-47af-899f-f78d12f8ca9e" />
-<img width="1911" height="955" alt="Screenshot 2026-12-24 173750" src="https://github.com/user-attachments/assets/8042791d-d429-4c13-a21d-053671424d4c" />
+<img width="940" height="513" alt="image" src="https://github.com/user-attachments/assets/2e489abb-99b7-4e73-86d9-c4d78ca31637" />
+<img width="940" height="470" alt="image" src="https://github.com/user-attachments/assets/2f377f94-e661-4851-a9b7-7b3d386c0bb3" />
 
 **Expected counts:** 4 and 3.
 
@@ -317,8 +319,9 @@ db.vehicles.find({
     }
 })
 ```
-<img width="1918" height="1077" alt="Screenshot 2026-12-24 175010" src="https://github.com/user-attachments/assets/0dbf7cfb-3cc3-4c1b-9fa9-bc5e7534faf3" />
-<img width="1918" height="882" alt="Screenshot 2026-12-24 175027" src="https://github.com/user-attachments/assets/fdc5aaa9-dc46-42f0-94e9-608ceaabfd7f" />
+
+<img width="940" height="528" alt="image" src="https://github.com/user-attachments/assets/5cd069d8-3276-4028-b6fd-0337eb0aa7d4" />
+<img width="940" height="432" alt="image" src="https://github.com/user-attachments/assets/a5638fbb-835c-4e92-8585-42bde540e407" />
 
 **Expected count:** 6.
 
@@ -334,8 +337,8 @@ db.vehicles.find({
 })
 ```
 
-<img width="1467" height="966" alt="Screenshot 2026-12-24 175309" src="https://github.com/user-attachments/assets/869595d4-089a-4caa-b86a-89ff00ec4da0" />
-<img width="1918" height="937" alt="Screenshot 2026-12-24 175324" src="https://github.com/user-attachments/assets/39e19104-c4f2-4560-b370-4dd0c5391e83" />
+<img width="806" height="459" alt="image" src="https://github.com/user-attachments/assets/53936777-c943-4f66-9dd4-81c2931dfd12" />
+<img width="940" height="682" alt="image" src="https://github.com/user-attachments/assets/de5c31f3-d04e-466a-97fe-ba681d3feb77" />
 
 **Expected counts:** 4 and 6.
 
@@ -351,8 +354,7 @@ db.vehicles.find({
 })
 ```
 
-<img width="662" height="1015" alt="Screenshot 2026-12-24 175627" src="https://github.com/user-attachments/assets/31d44ea1-77cd-4862-8f26-8f12cfaec071" />
-<img width="955" height="887" alt="Screenshot 2026-12-24 175649" src="https://github.com/user-attachments/assets/918e523c-14b2-482d-a47c-1c9a94d5c265" />
+<img width="596" height="914" alt="image" src="https://github.com/user-attachments/assets/0f859854-b92f-4d81-bcf4-2df0a445ca9d" />
 
 **Expected count:** 5.
 
@@ -367,7 +369,7 @@ db.vehicles.find({
 })
 ```
 
-<img width="1091" height="945" alt="Screenshot 2026-12-24 175753" src="https://github.com/user-attachments/assets/b00bc6c9-0e3a-45c5-804a-07461329842a" />
+<img width="940" height="873" alt="image" src="https://github.com/user-attachments/assets/551e8374-81a3-480f-a9c5-3af536c67626" />
 
 **Expected count:** 3.
 
@@ -382,8 +384,9 @@ db.vehicles.find({
     name: { $regex: "EV$" }
 })
 ```
-<img width="915" height="667" alt="Screenshot 2026-12-24 175933" src="https://github.com/user-attachments/assets/396097c5-094d-480f-ab2e-a3f98c138c62" />
-<img width="1021" height="647" alt="Screenshot 2026-12-24 175941" src="https://github.com/user-attachments/assets/b82e7705-7ccc-40e0-b841-9985b8d71054" />
+
+<img width="940" height="685" alt="image" src="https://github.com/user-attachments/assets/724cc7bb-15ac-4a0b-9c29-ce4089de829a" />
+<img width="940" height="596" alt="image" src="https://github.com/user-attachments/assets/d3aba77f-567b-41ca-87e8-eb2d8bab2570" />
 
 **Expected counts:** 2 and 2.
 
@@ -399,9 +402,9 @@ db.vehicles.find({
 })
 ```
 
-<img width="951" height="1023" alt="Screenshot 2026-12-24 180124" src="https://github.com/user-attachments/assets/8a8ded80-634a-4e11-969d-529f810bbdec" />
-<img width="915" height="692" alt="Screenshot 2026-12-24 180136" src="https://github.com/user-attachments/assets/205474e6-c3cc-49a6-86cd-ca4538a0874f" />
-<img width="971" height="801" alt="Screenshot 2026-12-24 180157" src="https://github.com/user-attachments/assets/d94aa139-1844-4b93-a7f4-3a2d491a658a" />
+<img width="805" height="839" alt="image" src="https://github.com/user-attachments/assets/7ae11d83-07dd-4384-9e8e-e704ed9d6192" />
+<img width="806" height="579" alt="image" src="https://github.com/user-attachments/assets/c5cfb06d-dbae-40a4-b9ec-31c1eb03c974" />
+<img width="940" height="776" alt="image" src="https://github.com/user-attachments/assets/721f8f5a-9664-4ead-a734-cdd8b33cf6d0" />
 
 **Expected counts:** 7 and 3.
 
@@ -418,7 +421,7 @@ db.vehicles.find(
 )
 ```
 
-<img width="786" height="651" alt="Screenshot 2026-12-24 181138" src="https://github.com/user-attachments/assets/94592796-bb94-4522-a056-15a2c5ad38da" />
+<img width="940" height="779" alt="image" src="https://github.com/user-attachments/assets/7e1210ca-f32a-4dd3-9170-605939c21a11" />
 
 **Expected count:** 3.
 
@@ -430,7 +433,8 @@ db.vehicles.find({
     "specifications.transmission": "Automatic"
 })
 ```
-<img width="1082" height="490" alt="Screenshot 2026-12-24 181257" src="https://github.com/user-attachments/assets/10e4f779-f5ac-40d6-bad0-d4ad763d0735" />
+
+<img width="940" height="426" alt="image" src="https://github.com/user-attachments/assets/73bd024f-0293-4da5-80f9-4c3fc1379a2f" />
 
 **Expected:** V107 – Innova.
 
@@ -443,7 +447,7 @@ db.vehicles.find({
 }).sort({ dailyRate: 1 })
 ```
 
-<img width="1152" height="485" alt="Screenshot 2026-12-24 181347" src="https://github.com/user-attachments/assets/8931eda8-9ef8-4a61-b8a7-53a90399995b" />
+<img width="940" height="396" alt="image" src="https://github.com/user-attachments/assets/505cd742-848a-48c8-a9ec-d175c484d938" />
 
 **Expected:** V109 – Nexon EV.
 
@@ -457,9 +461,8 @@ db.vehicles.find({
 })
 ```
 
-<img width="972" height="960" alt="Screenshot 2026-12-24 181543" src="https://github.com/user-attachments/assets/5002ee4d-558e-443f-9947-e915d1121f33" />
-<img width="1020" height="382" alt="Screenshot 2026-12-24 181602" src="https://github.com/user-attachments/assets/fa4c2640-288f-4baa-a789-a2995ceaa067" />
-
+<img width="598" height="505" alt="image" src="https://github.com/user-attachments/assets/7ea68d87-8a78-4c91-9bbc-c393e535493b" />
+<img width="940" height="352" alt="image" src="https://github.com/user-attachments/assets/d8414dd2-0085-4a6b-a599-77433f95d550" />
 
 **Expected counts:** 4 and 1.
 
@@ -471,9 +474,8 @@ db.vehicles.find({
 })
 ```
 
-<img width="1918" height="977" alt="Screenshot 2026-12-24 181741" src="https://github.com/user-attachments/assets/c3dd2373-e83f-4cd1-a555-74fca4380c95" />
-<img width="1918" height="882" alt="Screenshot 2026-12-24 181749" src="https://github.com/user-attachments/assets/49864e54-ca9b-4ccc-a643-beaed9bd3ce1" />
-
+<img width="940" height="479" alt="image" src="https://github.com/user-attachments/assets/4f3af47f-3b16-4d72-b009-04ea4e079906" />
+<img width="940" height="409" alt="image" src="https://github.com/user-attachments/assets/cc5e74c9-9372-4789-9426-a3720cd669dc" />
 
 **Expected count:** 6.
 
@@ -490,8 +492,8 @@ db.vehicles.find({
 })
 ```
 
-<img width="1085" height="1065" alt="Screenshot 2026-12-24 181910" src="https://github.com/user-attachments/assets/533d11b6-ef6e-44df-a11c-d6ad95fcb001" />
-<img width="1112" height="860" alt="Screenshot 2026-12-24 181923" src="https://github.com/user-attachments/assets/5d17c3fd-a170-441c-b42b-9359ebe7ba79" />
+<img width="840" height="713" alt="image" src="https://github.com/user-attachments/assets/a2d55483-2a2a-40ba-811e-dc554002952d" />
+<img width="842" height="508" alt="image" src="https://github.com/user-attachments/assets/a8467ead-7814-414f-bfa4-e2cc0e2e20b9" />
 
 **Expected count:** 6.
 
@@ -508,7 +510,7 @@ db.vehicles.find({
 })
 ```
 
-<img width="812" height="1072" alt="Screenshot 2026-12-24 182019" src="https://github.com/user-attachments/assets/7a44cff8-c497-4551-8778-4e91f203b16d" />
+<img width="940" height="1241" alt="image" src="https://github.com/user-attachments/assets/005cf1bd-1ef4-4b22-b9ca-37f9bb87be2c" />
 
 **Expected count:** 5.
 
@@ -525,7 +527,7 @@ db.vehicles.find(
 )
 ```
 
-<img width="877" height="367" alt="Screenshot 2026-12-24 182143" src="https://github.com/user-attachments/assets/6c67908b-4a61-46a7-94c9-c54f9104cef3" />
+<img width="940" height="393" alt="image" src="https://github.com/user-attachments/assets/7314097c-1eb2-4e54-9afa-dc43e5fc8b80" />
 
 **Expected count:** 8.
 
@@ -537,9 +539,9 @@ db.vehicles.find(
     { tags: 0, pickupSlots: 0 }
 )
 ```
-<img width="888" height="1078" alt="Screenshot 2026-12-24 182228" src="https://github.com/user-attachments/assets/c4da4854-8ff4-41b2-8475-1714ac4b4304" />
-<img width="713" height="935" alt="Screenshot 2026-12-24 182311" src="https://github.com/user-attachments/assets/52330f3f-ba1f-4732-9ab8-67584625f307" />
 
+<img width="699" height="719" alt="image" src="https://github.com/user-attachments/assets/eefbf73e-daa2-40a1-a1f1-ee2a6fd2e040" />
+<img width="695" height="650" alt="image" src="https://github.com/user-attachments/assets/dbb71271-45dd-4d90-b8ba-7930d66325f4" />
 
 **Expected:** All 10 documents without tags and pickupSlots.
 
@@ -556,7 +558,8 @@ db.vehicles.find(
     }
 )
 ```
-<img width="590" height="622" alt="Screenshot 2026-12-24 182345" src="https://github.com/user-attachments/assets/5a73768b-734e-4184-88cb-5c8da10aa45a" />
+
+<img width="738" height="778" alt="image" src="https://github.com/user-attachments/assets/bb0d87e8-e337-4b2a-b29e-4d8f2591d1e5" />
 
 **Expected count:** 5.
 
@@ -567,9 +570,8 @@ db.vehicles.find({ active: true })
     .sort({ dailyRate: -1, vehicleId: 1 })
 ```
 
-<img width="938" height="1072" alt="Screenshot 2026-12-24 182454" src="https://github.com/user-attachments/assets/88484d40-a28f-4b38-8fdd-52c3728c4d15" />
-<img width="766" height="891" alt="Screenshot 2026-12-24 182503" src="https://github.com/user-attachments/assets/4ff3dbfd-82ef-4215-9b32-fd7f9bf49512" />
-
+<img width="695" height="677" alt="image" src="https://github.com/user-attachments/assets/98458782-af03-489b-8641-2029a4411b87" />
+<img width="701" height="654" alt="image" src="https://github.com/user-attachments/assets/bda63a14-7f61-4f10-98d1-c62db454dcae" />
 
 **Expected:** 8 active vehicles in descending daily-rate order.
 
@@ -590,7 +592,8 @@ db.vehicles.find(
     }
 ).sort({ dailyRate: 1, vehicleId: 1 }).limit(3)
 ```
-<img width="685" height="466" alt="Screenshot 2026-12-24 182539" src="https://github.com/user-attachments/assets/000dff5d-2480-437d-b373-1cc397e3fb44" />
+
+<img width="856" height="583" alt="image" src="https://github.com/user-attachments/assets/637e2103-61cd-4ccf-b080-b66672511c9f" />
 
 **Expected:** V101, V102 and V108.
 
@@ -604,7 +607,7 @@ db.vehicles.find({ active: true })
     .limit(3)
 ```
 
-<img width="927" height="881" alt="Screenshot 2026-12-24 182620" src="https://github.com/user-attachments/assets/3f1c5f02-812e-4578-b02f-fec0d3111bc1" />
+<img width="730" height="520" alt="image" src="https://github.com/user-attachments/assets/23df6e43-24de-457e-8c60-45466563c5cf" />
 
 **Page 2:**
 
@@ -614,7 +617,8 @@ db.vehicles.find({ active: true })
     .skip(3)
     .limit(3)
 ```
-<img width="941" height="883" alt="Screenshot 2026-12-24 182644" src="https://github.com/user-attachments/assets/e5ab41e0-0d8c-48ad-badf-ad9e8ca6efa2" />
+
+<img width="749" height="703" alt="image" src="https://github.com/user-attachments/assets/10d2854d-43fe-4e26-ace8-2195dcbb0788" />
 
 **Expected:**
 
@@ -643,10 +647,9 @@ db.vehicles.find({
 }).pretty()
 ```
 
-<img width="601" height="222" alt="Screenshot 2026-12-24 182729" src="https://github.com/user-attachments/assets/527cf713-827a-4f39-92a2-0c545fa0ef4c" />
-<img width="571" height="221" alt="Screenshot 2026-12-24 182745" src="https://github.com/user-attachments/assets/e33057cc-888c-45f2-b3aa-fbaa88e9369f" />
-<img width="797" height="582" alt="Screenshot 2026-12-24 182806" src="https://github.com/user-attachments/assets/f2b2ad50-0a49-4fbf-811a-3058bbafab55" />
-
+<img width="751" height="278" alt="image" src="https://github.com/user-attachments/assets/41ce1868-e66a-4e7d-8b1d-1245a847d7a9" />
+<img width="714" height="276" alt="image" src="https://github.com/user-attachments/assets/c01f85f6-dd81-4682-860f-8127a40c7d77" />
+<img width="662" height="484" alt="image" src="https://github.com/user-attachments/assets/2173b843-7e7a-4d7b-979d-650fb3ce42d9" />
 
 **Expected:**
 
@@ -659,8 +662,8 @@ db.vehicles.find({
 ```
 db.vehicles.find({ "branch.city": "Coimbatore" })
 ```
-<img width="873" height="833" alt="Screenshot 2026-12-24 183224" src="https://github.com/user-attachments/assets/32acafff-aafb-4092-a6d8-6f1b8696b13c" />
 
+<img width="724" height="549" alt="image" src="https://github.com/user-attachments/assets/a6aef262-268d-45f5-ac8d-81347ca48426" />
 
 **Deactivate:**
 
@@ -670,15 +673,16 @@ db.vehicles.updateMany(
     { $set: { active: false } }
 )
 ```
-<img width="456" height="227" alt="Screenshot 2026-12-24 183244" src="https://github.com/user-attachments/assets/52df192b-abfd-4b1c-b10e-4045fc3fd13b" />
 
+<img width="570" height="284" alt="image" src="https://github.com/user-attachments/assets/b3b13322-56d0-434a-9f52-cf7ab68f83c1" />
 
 **Verify:**
 
 ```
 db.vehicles.find({ "branch.city": "Coimbatore" })
 ```
-<img width="873" height="840" alt="Screenshot 2026-12-24 183259" src="https://github.com/user-attachments/assets/9203cfc5-f802-4fa3-aed7-4bf6e2f07bf3" />
+
+<img width="671" height="646" alt="image" src="https://github.com/user-attachments/assets/399d90a1-93a1-41d9-adcc-e1cf75313f40" />
 
 **Reactivate:**
 
@@ -688,14 +692,16 @@ db.vehicles.updateMany(
     { $set: { active: true } }
 )
 ```
-<img width="456" height="232" alt="Screenshot 2026-12-24 183323" src="https://github.com/user-attachments/assets/f3c0eb70-9a01-497b-92bb-f33e0b729266" />
+
+<img width="570" height="290" alt="image" src="https://github.com/user-attachments/assets/98138898-54f6-4913-a5a1-d95d35757e6c" />
 
 **Final verification:**
 
 ```
 db.vehicles.find({ "branch.city": "Coimbatore" })
 ```
-<img width="865" height="835" alt="Screenshot 2026-12-24 183348" src="https://github.com/user-attachments/assets/f3de8550-3043-4a57-9c7e-a82a6612ad12" />
+
+<img width="782" height="755" alt="image" src="https://github.com/user-attachments/assets/c158a315-b6ab-47b2-a8c0-24ea9f7983b1" />
 
 **Expected:** Coimbatore vehicles are deactivated and then reactivated.
 
@@ -726,10 +732,10 @@ db.vehicles.findOne(
 )
 ```
 
-<img width="800" height="171" alt="Screenshot 2026-12-24 183449" src="https://github.com/user-attachments/assets/ae66fe0f-ccaf-4503-bba5-5174f8b4b7f5" />
-<img width="561" height="218" alt="Screenshot 2026-12-24 183506" src="https://github.com/user-attachments/assets/3d326fb6-854e-496f-9af5-43a6e277875c" />
-<img width="532" height="283" alt="Screenshot 2026-12-24 183535" src="https://github.com/user-attachments/assets/eb038acf-05d8-4b67-a8ec-e5511fd4fd7b" />
-<img width="822" height="173" alt="Screenshot 2026-12-24 183550" src="https://github.com/user-attachments/assets/ce78754e-bbb9-48e8-b1a1-b330ac811c49" />
+<img width="940" height="201" alt="image" src="https://github.com/user-attachments/assets/2cd07d47-eaf9-414d-9603-c96c66a65761" />
+<img width="940" height="201" alt="image" src="https://github.com/user-attachments/assets/bee577b2-62d4-491d-a010-2962e5635e82" />
+<img width="470" height="250" alt="image" src="https://github.com/user-attachments/assets/ffe9a7cd-e877-441d-a9ad-68f69fe912c9" />
+<img width="940" height="198" alt="image" src="https://github.com/user-attachments/assets/1d69e23e-cd6f-454e-bd68-49a75415ca1a" />
 
 **Expected:** V101 availableUnits changes from 6 to 8 and then to 7. Pickup slots remain unchanged.
 
@@ -756,11 +762,10 @@ db.vehicles.find({
 }).pretty()
 ```
 
-<img width="513" height="220" alt="Screenshot 2026-12-24 183759" src="https://github.com/user-attachments/assets/cf9f09bc-f86b-44e7-bb5f-829b47b376e1" />
-<img width="447" height="221" alt="Screenshot 2026-12-24 183823" src="https://github.com/user-attachments/assets/b8a5e4a2-5a93-493b-a5bf-3cd88e4c3d80" />
-<img width="477" height="227" alt="Screenshot 2026-12-24 183838" src="https://github.com/user-attachments/assets/53e7d17e-cc06-45c2-af7d-e64debe456ae" />
-<img width="810" height="816" alt="Screenshot 2026-12-24 183854" src="https://github.com/user-attachments/assets/e9e8fe4f-4216-49c9-a175-e9ad0caed406" />
-
+<img width="569" height="244" alt="image" src="https://github.com/user-attachments/assets/cb244916-9d03-42a9-bbec-0814c57f518a" />
+<img width="559" height="276" alt="image" src="https://github.com/user-attachments/assets/07b994c9-4962-45fd-9450-3788e8f626ac" />
+<img width="596" height="284" alt="image" src="https://github.com/user-attachments/assets/23a003cb-eb68-4f6a-8140-f434a943b19f" />
+<img width="674" height="679" alt="image" src="https://github.com/user-attachments/assets/f4deb0e5-3367-4c9c-814b-ddf8188360d2" />
 
 **Expected:**
 
@@ -803,9 +808,9 @@ db.vehicles.replaceOne(
 db.vehicles.findOne({ vehicleId: "V110" })
 ```
 
-<img width="782" height="255" alt="Screenshot 2026-12-24 184026" src="https://github.com/user-attachments/assets/587a9e5b-5180-4f97-ab20-e1e0bbe95301" />
-<img width="640" height="555" alt="Screenshot 2026-12-24 184051" src="https://github.com/user-attachments/assets/e2470a5c-2eef-404d-817e-e7891376c1ad" />
-<img width="660" height="45" alt="Screenshot 2026-12-24 184105" src="https://github.com/user-attachments/assets/40b09462-fb4b-47f8-8c6b-f43783a3a94e" />
+<img width="940" height="307" alt="image" src="https://github.com/user-attachments/assets/42f9966f-7473-4afe-8b2c-fb9568361000" />
+<img width="679" height="589" alt="image" src="https://github.com/user-attachments/assets/af21410c-201b-4a6f-9bfa-9808c358fd9f" />
+<img width="825" height="56" alt="image" src="https://github.com/user-attachments/assets/17748210-f807-4469-a48a-d9c678ed70e1" />
 
 **Expected:** V110 is replaced with the new Tiago EV Plus document.
 
@@ -845,8 +850,9 @@ db.vehicles.updateOne(
     { upsert: true }
 )
 ```
-<img width="695" height="641" alt="Screenshot 2026-12-24 184237" src="https://github.com/user-attachments/assets/b163b1bc-d282-47d6-b161-bd2173ded955" />
-<img width="798" height="266" alt="Screenshot 2026-12-24 184259" src="https://github.com/user-attachments/assets/8dca7081-9c47-4e8b-a50b-d5bc1056c307" />
+
+<img width="869" height="801" alt="image" src="https://github.com/user-attachments/assets/e020209a-10f8-4527-8b29-cc64eb7046dc" />
+<img width="940" height="313" alt="image" src="https://github.com/user-attachments/assets/a5d9c06f-c27b-4435-b705-125d20e0faa8" />
 
 **Second upsert – update V111:**
 
@@ -884,7 +890,7 @@ db.vehicles.updateOne(
 )
 ```
 
-<img width="613" height="645" alt="Screenshot 2026-12-24 184316" src="https://github.com/user-attachments/assets/8b2927b3-4b7e-4263-9b19-53a7e16ef083" />
+<img width="641" height="675" alt="image" src="https://github.com/user-attachments/assets/3a248ddc-e333-468c-9dd9-b66c0e652c74" />
 
 **Verify:**
 
@@ -892,7 +898,8 @@ db.vehicles.updateOne(
 db.vehicles.findOne({ vehicleId: "V111" })
 db.vehicles.countDocuments({ vehicleId: "V111" })
 ```
-<img width="651" height="57" alt="Screenshot 2026-12-24 184332" src="https://github.com/user-attachments/assets/16723e6b-fd6f-423a-a0d3-9c45fdfd3877" />
+
+<img width="814" height="71" alt="image" src="https://github.com/user-attachments/assets/96aa3d9f-6b6a-4d3e-b597-f5db2e7e9e19" />
 
 **Expected:** Only one V111 document exists, with dailyRate 2000.
 
@@ -906,21 +913,24 @@ db.vehicles.countDocuments({ vehicleId: "V111" })
 ```
 db.vehicles.findOne({ vehicleId: "V104" })
 ```
-<img width="771" height="253" alt="Screenshot 2026-12-24 184459" src="https://github.com/user-attachments/assets/668d72e7-b870-49a2-9804-866de40f5668" />
+
+<img width="940" height="309" alt="image" src="https://github.com/user-attachments/assets/c2fbab71-89c8-4f63-9109-f8d6bae01dc5" />
 
 **Delete:**
 
 ```
 db.vehicles.deleteOne({ vehicleId: "V104" })
 ```
-<img width="602" height="36" alt="Screenshot 2026-12-24 184518" src="https://github.com/user-attachments/assets/9156208d-fa4d-4589-8dfc-5874086aa944" />
+
+<img width="753" height="45" alt="image" src="https://github.com/user-attachments/assets/3d3ff468-db7f-4cb8-a40f-a0ecdacce60e" />
 
 **Verify:**
 
 ```
 db.vehicles.findOne({ vehicleId: "V104" })
 ```
-<img width="587" height="37" alt="Screenshot 2026-12-24 184531" src="https://github.com/user-attachments/assets/4925e652-0e4b-4b98-88b1-6e0585b87f41" />
+
+<img width="734" height="46" alt="image" src="https://github.com/user-attachments/assets/4d0cbd0b-bcc2-4033-a5b9-e84bde15f79f" />
 
 **Expected:** One document deleted. Verification returns null.
 
@@ -932,7 +942,8 @@ db.vehicles.find({
     vehicleId: { $in: ["V102", "V106"] }
 })
 ```
-<img width="833" height="598" alt="Screenshot 2026-12-24 184624" src="https://github.com/user-attachments/assets/311cf935-b8d7-48a8-be31-e7032dac2489" />
+
+<img width="648" height="329" alt="image" src="https://github.com/user-attachments/assets/1cef9574-f50c-4abb-a65b-cebc67c23882" />
 
 **Delete:**
 
@@ -941,7 +952,8 @@ db.vehicles.deleteMany({
     vehicleId: { $in: ["V102", "V106"] }
 })
 ```
-<img width="467" height="66" alt="Screenshot 2026-12-24 184642" src="https://github.com/user-attachments/assets/a0cd9680-9438-40dc-bfb1-9ca1859ff38b" />
+
+<img width="584" height="83" alt="image" src="https://github.com/user-attachments/assets/e7432fff-283d-4d40-ab47-6aae2c84bded" />
 
 **Verify:**
 
@@ -950,7 +962,8 @@ db.vehicles.find({
     vehicleId: { $in: ["V102", "V106"] }
 })
 ```
-<img width="435" height="61" alt="Screenshot 2026-12-24 184653" src="https://github.com/user-attachments/assets/34568e21-5c53-4967-bbbf-1b4be119889f" />
+
+<img width="544" height="76" alt="image" src="https://github.com/user-attachments/assets/31d6f0a2-8106-4774-827b-a0812fdaf2b5" />
 
 **Expected:** Two documents deleted. No matching documents remain.
 
@@ -960,7 +973,8 @@ db.vehicles.find({
 ```
 db.vehicles.countDocuments()
 ```
-<img width="525" height="43" alt="Screenshot 2026-12-24 184800" src="https://github.com/user-attachments/assets/0871eb17-dd88-4c07-81c4-4e959dc9fe50" />
+
+<img width="656" height="54" alt="image" src="https://github.com/user-attachments/assets/c4d9e75f-4134-439d-80f1-81f90b8fe990" />
 
 **Verify the updated and retained vehicles:**
 
@@ -971,8 +985,9 @@ db.vehicles.find({
     }
 }).pretty()
 ```
-<img width="905" height="1027" alt="Screenshot 2026-12-24 184831" src="https://github.com/user-attachments/assets/864bcef4-4d0d-43ba-9559-5499b3c4ebcf" />
-<img width="825" height="662" alt="Screenshot 2026-12-24 184840" src="https://github.com/user-attachments/assets/a4c2abc0-00d6-4990-90dd-5f442eb898c8" />
+
+<img width="598" height="610" alt="image" src="https://github.com/user-attachments/assets/b1ea3df4-4a3b-4e85-b418-ee1b8e45a499" />
+<img width="799" height="641" alt="image" src="https://github.com/user-attachments/assets/c8f2fcc9-943f-447f-97bf-2255ca93f55a" />
 
 **Verify deleted vehicles:**
 
@@ -983,15 +998,15 @@ db.vehicles.find({
     }
 })
 ```
-<img width="498" height="55" alt="Screenshot 2026-12-24 184906" src="https://github.com/user-attachments/assets/1963b8ca-c1fe-463a-8d04-9a3da0a1ac2d" />
+
+<img width="623" height="69" alt="image" src="https://github.com/user-attachments/assets/b0a375d0-7e8c-4add-81f7-09f38849e525" />
 
 **Display all remaining vehicles:**
 
 ```
 db.vehicles.find().sort({ vehicleId: 1 }).pretty()
 ```
-<img width="1307" height="963" alt="Screenshot 2026-12-24 184935" src="https://github.com/user-attachments/assets/3f8d181c-125b-4dfc-b508-41d1511f56fb" />
-<img width="1048" height="888" alt="Screenshot 2026-12-24 184949" src="https://github.com/user-attachments/assets/9647df38-e1f0-4067-8af3-f9d0d969da72" />
+
 
 **Expected final count:** 8 documents.
 
